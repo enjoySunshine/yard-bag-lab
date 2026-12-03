@@ -1,0 +1,14 @@
+{
+  "name": "yard-bag-lab",
+  "version": "1.0.0",
+  "description": "Collect marks that fall inside a yard",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/bbox": "7.5.1",
+    "@turf/boolean-point-in-polygon": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "rbush": "3.0.1"
+  }
+}
